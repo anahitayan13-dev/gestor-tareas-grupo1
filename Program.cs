@@ -20,7 +20,13 @@ while (opcion != 5)
     {
         case 1:
     Console.Write("Ingrese el nombre de la tarea: ");
-    string nombre = Console.ReadLine();
+    string nombre = Console.ReadLine() ?? "";
+
+    while (nombre.Trim() == "")
+    {
+        Console.Write("El nombre no puede estar vacio. Ingrese nuevamente: ");
+        nombre = Console.ReadLine() ?? "";
+    }
 
     Console.WriteLine("Seleccione la prioridad:");
     Console.WriteLine("1. Alta");
@@ -28,21 +34,19 @@ while (opcion != 5)
     Console.WriteLine("3. Baja");
     Console.Write("Prioridad: ");
 
-    int prioridad = int.Parse(Console.ReadLine());
+    int.TryParse(Console.ReadLine(), out int prioridad);
 
-    if (prioridad >= 1 && prioridad <= 3)
+    while (prioridad < 1 || prioridad > 3)
     {
-        tareas.Add(nombre);
-        prioridades.Add(prioridad);
-        completadas.Add(false);
-
-        Console.WriteLine("Tarea agregada correctamente.");
-    }
-    else
-    {
-        Console.WriteLine("Prioridad no valida.");
+        Console.WriteLine("Prioridad no valida. Ingrese un numero del 1 al 3:");
+        int.TryParse(Console.ReadLine(), out prioridad);
     }
 
+    tareas.Add(nombre);
+    prioridades.Add(prioridad);
+    completadas.Add(false);
+
+    Console.WriteLine("Tarea agregada correctamente.");
     break;
 
         case 2:
