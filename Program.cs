@@ -46,7 +46,10 @@ while (opcion != 5)
     prioridades.Add(prioridad);
     completadas.Add(false);
 
-    Console.WriteLine("Tarea agregada correctamente.");
+    Console.WriteLine("\nTarea agregada correctamente.");
+Console.WriteLine("Nombre: " + nombre);
+Console.WriteLine("Prioridad: " + prioridad);
+Console.WriteLine("Estado: Pendiente");
     break;
 
         case 2:
