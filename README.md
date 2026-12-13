@@ -6,9 +6,7 @@
 
 
 
-\- Anahi Tayan
-
-
+\- Anahi Tayan - cambio del integrante 3
 
 \## Descripción
 
