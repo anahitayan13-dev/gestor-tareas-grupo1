@@ -6,7 +6,7 @@ int opcion = 0;
 
 while (opcion != 5)
 {
-    Console.WriteLine("\n--- GESTOR DE TAREAS ---");
+    Console.WriteLine("\n*** GESTOR DE TAREAS ***");
     Console.WriteLine("1. Agregar tarea");
     Console.WriteLine("2. Listar tareas");
     Console.WriteLine("3. Marcar tarea como hecha");
